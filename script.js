@@ -25,7 +25,7 @@ function buscarPokemon() {
         })
         .then(datos => {
             if (datos.length === 0) {
-                resultados.innerHTML = "<p>No se ha encontrado ningun Pokemon con esos criterios</p>";
+                resultados.innerHTML = "<p>No se ha encontrado ningún Pokémon con esos criterios</p>";
                 return;
             }
             mostrarPokemon(datos);
@@ -51,7 +51,7 @@ function mostrarPokemon(lista) {
         tarjeta.innerHTML =
             "<h2>#" + idFormateado + " - " + p.name + legendario + "</h2>" +
             "<p>Tipos: " + tipos + "</p>" +
-            "<p>Generacion: " + p.generation + "</p>";
+            "<p>Generación: " + p.generation + "</p>";
 
         resultados.appendChild(tarjeta);
     });
