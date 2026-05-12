@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    color: #cc0000;
+}
+
+.filtros {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.filtros input,
+.filtros select,
+.filtros button {
+    padding: 8px;
+    margin-right: 8px;
+    font-size: 14px;
+}
+
+.filtros button {
+    background-color: #cc0000;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.filtros button:disabled {
+    background-color: gray;
+}
+
+#resultados {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    width: 220px;
+}
+
+.tarjeta h2 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+}
+
+.tarjeta p {
+    margin: 4px 0;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokedex</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Pokedex</h1>
+
+    <div class="filtros">
+        <input type="text" id="nombre" placeholder="Nombre">
+
+        <select id="tipo">
+            <option value="">Todos los tipos</option>
+            <option value="Fire">Fire</option>
+            <option value="Water">Water</option>
+            <option value="Grass">Grass</option>
+            <option value="Electric">Electric</option>
+            <option value="Ice">Ice</option>
+            <option value="Poison">Poison</option>
+            <option value="Flying">Flying</option>
+        </select>
+
+        <select id="generacion">
+            <option value="">Todas las generaciones</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+        </select>
+
+        <label>
+            <input type="checkbox" id="legendario"> Solo legendarios
+        </label>
+
+        <button id="buscar">Buscar</button>
+    </div>
+
+    <div id="resultados"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
